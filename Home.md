@@ -2,8 +2,10 @@
 
 These pages are the main documentation for Narcissus, a JavaScript interpreter written in pure JavaScript.
 
-Technical documentation:
+# Technical documentation
 
+* Installation
+* Running Narcissus
 * [[Narcissus internals]]
 
 # Get involved
