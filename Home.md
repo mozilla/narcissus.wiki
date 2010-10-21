@@ -3,7 +3,7 @@
 Narcissus is a JavaScript interpreter written in pure JavaScript, using the [SpiderMonkey](http://www.mozilla.org/js/spidermonkey/) engine.
 
 * [[Development]]
-* [[Terminology]]
+* [[Narcissus-internals|Narcissus internals]]
 
 # Get involved
 
