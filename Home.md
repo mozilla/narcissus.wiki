@@ -2,25 +2,27 @@
 
 These pages are the main documentation for Narcissus, a JavaScript interpreter written in pure JavaScript.
 
+Technical documentation:
+
+* [[Narcissus internals]]
+
 # Get involved
 
-Learn about Narcissus and get involved at:
+Here's how you can get involved with Narcissus:
 
-* [Narcissus mailing list](https://mail.mozilla.org/listinfo/narcissus) ([archives](https://mail.mozilla.org/pipermail/narcissus/))
-* `#narcissus` on [irc.mozilla.org](http://irc.mozilla.org/)
-* [Narcissus bugs](https://bugzilla.mozilla.org/buglist.cgi?quicksearch=component%3ANarcissus) in Bugzilla
-* Details of [[Narcissus internals]]
-
-Bugs should be reported via [Bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=Other+Applications&component=Narcissus).
+* Join the [mailing list](https://mail.mozilla.org/listinfo/narcissus) ([archives](https://mail.mozilla.org/pipermail/narcissus/))
+* Join the `#narcissus` channel on [irc.mozilla.org](http://irc.mozilla.org/)
+* Read up on [Narcissus bugs](https://bugzilla.mozilla.org/buglist.cgi?quicksearch=component%3ANarcissus) in Bugzilla
+* Submit [new Narcissus bugs](https://bugzilla.mozilla.org/enter_bug.cgi?product=Other+Applications&component=Narcissus) in Bugzilla
+* Hack!
 
 # Open tasks
 
-Looking for a way to contribute?
+Looking for coding projects to contribute to? Here are some areas where we could use your help:
 
 * [Bug 584777](https://bugzilla.mozilla.org/show_bug.cgi?id=584777) tracks open code-cleanup bugs.
-* Currently failing SpiderMonkey tests: [tests/narcissus-failures.txt](http://github.com/mozilla/narcissus/blob/master/tests/narcissus-failures.txt)
-
-SpiderMonkey tests live in the [js/src/tests](http://mxr.mozilla.org/mozilla-central/source/js/src/tests/) directory of the central Mozilla repository. To run them, you will need to [build SpiderMonkey from source](https://developer.mozilla.org/en/SpiderMonkey_Build_Documentation). We're always happy to help on the `#narcissus` channel on [irc.mozilla.org](http://irc.mozilla.org/).
+* The [tests/narcissus-failures.txt](http://github.com/mozilla/narcissus/blob/master/tests/narcissus-failures.txt) file tracks our current failing [SpiderMonkey tests](http://mxr.mozilla.org/mozilla-central/source/js/src/tests/).
+* [Bug 595287](https://bugzilla.mozilla.org/show_bug.cgi?id=595287): implement ES5 strict mode
 
 # Fork this code!
 
