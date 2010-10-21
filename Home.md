@@ -4,7 +4,7 @@ Narcissus is a JavaScript interpreter written in pure JavaScript, using the [Spi
 
 # Get involved
 
-The [Narcissus mailing list](https://mail.mozilla.org/listinfo/narcissus) ([archives](https://mail.mozilla.org/pipermail/narcissus/)) is the place to go with questions or discussion topics. You can also join us on the `#narcissus` channel on [irc.mozilla.org](http://irc.mozilla.org/). Bugs should be reported via [Bugzilla](http://bugzilla.mozilla.org/).
+The [Narcissus mailing list](https://mail.mozilla.org/listinfo/narcissus) ([archives](https://mail.mozilla.org/pipermail/narcissus/)) is the place to go with questions or discussion topics. You can also join us on the `#narcissus` channel on [irc.mozilla.org](http://irc.mozilla.org/). Bugs should be reported via [Bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=Other+Applications&component=Narcissus).
 
 # Projects
 
