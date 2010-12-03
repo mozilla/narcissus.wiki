@@ -32,16 +32,18 @@ Narcissus is divided into four "modules" (using the [module pattern](http://yuib
 * `Narcissus.lexer` (`jslex.js`): lexer
 * `Narcissus.parser` (`jsparse.js`): parser
 * `Narcissus.interpreter` (`jsexec.js`): interpreter
+* `Narcissus.decompiler` (`jsdecomp.js`): decompiler
 
-The `Narcissus.interpreter` module is optional; that is, it's possible to load just the first three files to obtain a JavaScript parser written in portable JavaScript.
+The `Narcissus.interpreter` and `Narcissus.decompiler` modules are optional; that is, it's possible to load just the first three files to obtain a JavaScript parser written in portable JavaScript.
 
 # Host language requirements
 
 These are the host language versions required by each module/source file:
 
-* jsdefs.js: ES3 + `const` + `Object.defineProperty`
-* jslex.js: ES3 + `const` + `Object.defineProperty`
-* jsparse.js: ES3 + `const` + `Object.defineProperty`
+* jsdefs.js: ES3 + `const` + `__proto__ = null` + `Object.defineProperty`
+* jslex.js: ES3 + `const` + `__proto__ = null` + `Object.defineProperty`
+* jsparse.js: ES3 + `const` + `__proto__ = null` + `Object.defineProperty`
+* jsdecomp.js: *not yet specified*
 * jsssa.js: *not yet specified*
 * jsexec.js: SpiderMonkey JS 1.8.5:
   * `const` (Harmony)
@@ -55,7 +57,7 @@ These are the host language versions required by each module/source file:
   * `__proto__ = null` (replaceable with ES5 `Object.create` or [Harmony maps](http://wiki.ecmascript.org/doku.php?id=strawman:simple_maps_and_sets))
   * `__proto__ = obj` (replaceable with ES5 `Object.create`)
 
-The first three modules are web-portable. Only `jsssa.js` and `jsexec.js` depend on SpiderMonkey extensions.
+The first four modules are fairly web-portable, except for IE. The `jsssa.js` and `jsexec.js` files depend on SpiderMonkey extensions.
 
 # User languages
 
