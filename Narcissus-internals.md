@@ -15,10 +15,22 @@ Loading the Narcissus source files creates a global variable `Narcissus`.
 <tr>
     <th>Property</th>
     <th>Options</th>
+    <th>Meaning</th>
 </tr>
 <tr>
     <td><code>version</code></td>
-    <td><code>"185"</code>, <code>"harmony"</code></td>
+    <td><code>"185"</code> (default), <code>"harmony"</code></td>
+    <th>JavaScript language version</th>
+</tr>
+<tr>
+    <td><code>ecma3OnlyMode</code></td>
+    <td><code>false</code> (default), <code>true</code></td>
+    <th>strict adherence to ES3 syntax</th>
+</tr>
+<tr>
+    <td><code>parenFreeMode</code></td>
+    <td><code>false</code> (default), <code>true</code></td>
+    <th>experimental "paren-free" syntactic extensions</th>
 </tr>
 </table>
 
