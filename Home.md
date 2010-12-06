@@ -12,6 +12,10 @@ To run the Narcissus shell, install the [SpiderMonkey shell](https://developer.m
       -i, --interactive     enable interactive shell
       -H, --harmony         enable ECMAScript Harmony mode
       -S, --ssa             enable parse-time SSA construction
+      -P, --parse-only      stop after the parsing stage and output pretty-printed
+                            source code
+      -3, --ecma3-only      restrict source language to ECMA-262 Edition 3
+      -p, --paren-free      use experimental paren-free syntax
 
 # Running the test suite
 
