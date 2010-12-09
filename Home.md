@@ -10,6 +10,8 @@ To run the Narcissus shell, install the [SpiderMonkey shell](https://developer.m
       -e JS_EXPS, --expression=JS_EXPS
                             JS expression to evaluate
       -i, --interactive     enable interactive shell
+      -I, --interactive-meta
+                            load Narcissus but run interactive SpiderMonkey shell
       -H, --harmony         enable ECMAScript Harmony mode
       -S, --ssa             enable parse-time SSA construction
       -P, --parse-only      stop after the parsing stage and output pretty-printed
