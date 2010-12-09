@@ -23,7 +23,16 @@ To run the Narcissus shell, install the [SpiderMonkey shell](https://developer.m
 
 Before a pull request is accepted, you must run the SpiderMonkey test suite through `njs` and make sure that no new tests are failing.
 
-**TODO:** info on running test suite
+To run the test suite, either set the `NJS_TESTS` environment variable to the path to the `js/src/tests` directory in the SpiderMonkey source tree, or create a symbolic link to `js/src/tests` in the top-level Narcissus directory. Then run the `jstests` script.
+
+    usage: jstests [-h | -a | <test> ...]
+      -h      display this usage information and quit
+      -a      run all but the slowest tests (those in xfail/narcissus-slow.txt)
+      <test>  path to individual test (relative to test directory)
+    
+    With no arguments, jstests runs all tests except those listed in
+    xfail/narcissus-failures.txt, which includes all the tests listed in
+    xfail/narcissus-slow.txt.
 
 # Technical documentation
 
