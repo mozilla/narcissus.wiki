@@ -59,9 +59,3 @@ Looking for coding projects to contribute to? Here are some areas where we could
 # Fork this code!
 
 Narcissus is open source code. You can always fork the code and modify it. If you'd like to contribute your edits back to us, you can do a pull request on Github. However, we can only accept pull requests from people who have filled out a [Mozilla committer's agreement](http://www.mozilla.org/hacking/committer/). If you have any trouble with this process, feel free to ask us for help on [#narcissus](http://irc.mozilla.org/) and we'll do everything we can to help.
-
-# FAQ
-
-## Would it be possible for Narcissus to be modified to avoid the dependency on SpiderMonkey to provide JavaScript developers with a full-fledged cross-platform JavaScript lexer/parser? If not, has thought been given to exposing such utilities in a standardized cross-platform manner?
-
-?
